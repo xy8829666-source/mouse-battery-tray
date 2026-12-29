@@ -78,6 +78,8 @@ tests/Probe.cs
 *.ico
 !src/MouseBatteryTray.ico
 !screenshots/menu.png
+!screenshots/menu-sample.png
+!screenshots/menu-unknown.png
 !screenshots/tooltip.png
 !LICENSE.txt
 !NOTICE.txt
